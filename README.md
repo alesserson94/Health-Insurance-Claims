@@ -1,10 +1,10 @@
 # Health-Insurance-Claims
 
-**Project Overview**
+## Project Overview
 
 Meridian Health Partners, a fictitious health insurance company, has some questions that they need answered:
 
-**Questions to Answer**
+## Questions to Answer
 
 1. What is the total paid claims per claim type, and does the loss ratio vary across plans?
 2. Which providers should be flagged for an in-network performance review?
@@ -12,7 +12,7 @@ Meridian Health Partners, a fictitious health insurance company, has some questi
 4. Who are the highest-cost members, and what is driving that?
 5. Which diagnoses account for the highest spend? Could they benefit from a care management program?
 
-**Tech Stack Used**
+## Tech Stack Used
 
 MySQL
 Excel
