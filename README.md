@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Meridian Health Partners, a fictitious health insurance company, has some questions that they need answered:
+Meridian Health Partners, a fictitious health insurance company, has some questions that they need answered.
 
 ## Questions to Answer
 
